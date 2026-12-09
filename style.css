@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body{
+  font-family:  Helvetica;
+  font-size: 16px;
+  background-color: rgba(5, 5, 120, 0.957);
+  margin: 0;
+  padding: 30px;
+}
+
+main{
+  max-width: 800px;
+  background-color: white;
+  margin:  15px auto;
+  padding: 25px;
+  border: 15px;
+  border-radius: 15px;
+  min-height: 550px;
+  text-align: center;
+}
+
+h1{
+  text-align: center;
+}
+
+#quiz {
+  margin-top: 20px;
+}
+
+#questions {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#questions label{
+  display: block;
+border: 16px;
+padding: 10px;
+margin: 5px;
+border-radius: 8px;
+}
+
+#questions label:hover{
+  background-color: rgb(51, 143, 236);
+}
+
+button {
+  background-color: #1456a0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #0d3d75;
+}
+
+button:disabled {
+  background-color: #9bb9dc;
+  cursor: not-allowed;
+}
+#feedback {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+#result {
+  background-color: #edf4ff;
+  color: #1456a0;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Markering när man väljer ett svar */
+#questions label:has(input:checked) {
+  background-color: #c5dcff;
+  border: 2px solid #1456a0;
+  font-weight: bold;
+}
+
+#questions button {
+  display: block;
+  margin-top: 25px;
+}
+/* Grönt när svaret är rätt */
+#feedback.correct {
+  color: green;
+  background-color: #d4edda;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Rött när svaret är fel */
+#feedback.incorrect {
+  color: red;
+  background-color: #f8d7da;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border: 7px solid #2878d0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1456a0;
+  margin: 20px auto;
+}
