@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,18 +13,19 @@
   <main>
     <section id="welcome">
       <h1>Välkommen till Quizmotor!</h1>
-      <p>Svara på 5 frågor och se hur många poäng du får.</p>
+      <p>Svara på <span id="questionCount"></span> frågor och se hur många poäng du får.</p>
       <button id="startButton" type="button">Starta quizet</button>
     </section>
   
     <section id="quiz" hidden>
-      <h1>Quiz</h1>
       <p id="status">Laddar upp frågor...</p>
-      <div id="questions"></div>
+
+      <form id="questions"></form>
+
       <p id="feedback"></p>
-      </section>
-      
-      <section id="result" hidden></section>
+      <div id="result" hidden></div>
+
+    </section>
       </main>
   
 </body>
